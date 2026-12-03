@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>طاقة المستقبل | نحو عالم مستدام ونظيف</title>
+    <!-- استدعاء مكتبة Tailwind CSS للتصميم -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- استدعاء خط Cairo من Google Fonts لدعم اللغة العربية بشكل أنيق -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <!-- استدعاء مكتبة أيقونات Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#10b981', // أخضر زمردي
+                        secondary: '#0f172a', // كحلي داكن
+                        accent: '#f59e0b', // أصفر شمسي
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- شريط التنقل العلوي (Navbar) -->
+    <header class="fixed w-full top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- الشعار -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-emerald-500 to-teal-400 flex items-center justify-center text-white shadow-lg shadow-emerald-500/30 group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-bolt text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-black bg-gradient-to-l from-slate-900 to-emerald-600 bg-clip-text text-transparent">
+                        طاقة المستقبل
+                    </span>
+                </a>
+
+                <!-- روابط التنقل للشاشات الكبيرة -->
+                <nav class="hidden md:flex items-center gap-8 font-semibold text-slate-600">
+                    <a href="#home" class="hover:text-emerald-600 transition-colors">الرئيسية</a>
+                    <a href="#types" class="hover:text-emerald-600 transition-colors">مصادر الطاقة</a>
+                    <a href="#stats" class="hover:text-emerald-600 transition-colors">إحصائيات عالمية</a>
+                    <a href="#calculator" class="hover:text-emerald-600 transition-colors">حاسبة الطاقة الشمسية</a>
+                    <a href="#contact" class="px-5 py-2.5 rounded-xl bg-emerald-600 text-white hover:bg-emerald-700 transition-all shadow-md shadow-emerald-600/20">
+                        تواصل معنا
+                    </a>
+                </nav>
+
+                <!-- زر القائمة للهواتف -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100 focus:outline-none">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- قائمة الهواتف المنسدلة -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-3 shadow-xl">
+            <a href="#home" class="block py-2 px-3 rounded-lg font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-600">الرئيسية</a>
+            <a href="#types" class="block py-2 px-3 rounded-lg font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-600">مصادر الطاقة</a>
+            <a href="#stats" class="block py-2 px-3 rounded-lg font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-600">إحصائيات عالمية</a>
+            <a href="#calculator" class="block py-2 px-3 rounded-lg font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-600">حاسبة الطاقة الشمسية</a>
+            <a href="#contact" class="block py-2.5 px-3 rounded-xl bg-emerald-600 text-white text-center font-bold">تواصل معنا</a>
+        </div>
+    </header>
+
+    <!-- القسم الرئيسي (Hero Section) -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-44 lg:pb-32 overflow-hidden bg-slate-900 text-white">
+        <!-- خلفية جمالية متدرجة -->
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-emerald-900/40 via-slate-900 to-slate-950"></div>
+        <div class="absolute -top-24 -left-24 w-96 h-96 bg-emerald-500/20 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8 text-center lg:text-right">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-sm font-bold">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                        نحو مستقبل خالٍ من الانبعاثات الكربونية
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight">
+                        قوة الطبيعة بين يديك لبناء <span class="text-transparent bg-clip-text bg-gradient-to-l from-emerald-400 to-amber-300">غدٍ مستدام</span>
+                    </h1>
+                    <p class="text-lg sm:text-xl text-slate-300 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        اكتشف أحدث تقنيات الطاقة النظيفة والمتجددة. من الألواح الشمسية عالية الكفاءة إلى طاقة الرياح والهيدروجين الأخضر، نساعدك في التحول نحو طاقة ذكية وصديقة للبيئة.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#calculator" class="px-8 py-4 rounded-2xl bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold text-lg transition-all shadow-lg shadow-emerald-500/25 flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-calculator"></i>
+                            احسب توفيرك الآن
+                        </a>
+                        <a href="#types" class="px-8 py-4 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-lg backdrop-blur-sm border border-white/10 transition-all flex items-center justify-center gap-2">
+                            استكشف المصادر
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- بطاقة بصرية تفاعلية -->
+                <div class="relative mx-auto w-full max-w-lg">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-700/50 bg-slate-800/50 backdrop-blur-xl p-6 space-y-6">
+                        <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.src='https://placehold.co/800x500/0f172a/10b981?text=Clean+Energy'"
+                             alt="ألواح الطاقة الشمسية" 
+                             class="w-full h-64 object-cover rounded-2xl">
+                        
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-700/50">
+                                <div class="text-amber-400 text-2xl mb-1"><i class="fa-solid fa-sun"></i></div>
+                                <div class="text-2xl font-black text-white">100%</div>
+                                <div class="text-xs text-slate-400">طاقة نظيفة ومتجددة</div>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-700/50">
+                                <div class="text-emerald-400 text-2xl mb-1"><i class="fa-solid fa-leaf"></i></div>
+                                <div class="text-2xl font-black text-white">-75%</div>
+                                <div class="text-xs text-slate-400">تقليل البصمة الكربونية</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم أنواع ومصادر الطاقة المتجددة -->
+    <section id="types" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-emerald-600 font-bold tracking-wider uppercase text-sm">التنوع البيئي</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900">أهم مصادر الطاقة المتجددة</h2>
+                <p class="text-slate-600 text-lg">تعتمد استراتيجيات الطاقة الحديثة على تنويع المصادر الطبيعية لضمان استدامة الإمدادات الكهربائية دون الإضرار بكوكب الأرض.</p>
+            </div>
+
+            <!-- أزرار تصفية المصادر -->
+            <div class="flex flex-wrap justify-center gap-3 mb-12" id="filter-buttons">
+                <button onclick="filterEnergy('all')" class="filter-btn active px-6 py-2.5 rounded-full font-bold text-sm bg-emerald-600 text-white shadow-md transition-all">الكل</button>
+                <button onclick="filterEnergy('solar')" class="filter-btn px-6 py-2.5 rounded-full font-bold text-sm bg-slate-100 text-slate-600 hover:bg-emerald-50 hover:text-emerald-600 transition-all">الطاقة الشمسية</button>
+                <button onclick="filterEnergy('wind')" class="filter-btn px-6 py-2.5 rounded-full font-bold text-sm bg-slate-100 text-slate-600 hover:bg-emerald-50 hover:text-emerald-600 transition-all">طاقة الرياح</button>
+                <button onclick="filterEnergy('hydro')" class="filter-btn px-6 py-2.5 rounded-full font-bold text-sm bg-slate-100 text-slate-600 hover:bg-emerald-50 hover:text-emerald-600 transition-all">الطاقة الكهرومائية</button>
+                <button onclick="filterEnergy('hydrogen')" class="filter-btn px-6 py-2.5 rounded-full font-bold text-sm bg-slate-100 text-slate-600 hover:bg-emerald-50 hover:text-emerald-600 transition-all">الهيدروجين الأخضر</button>
+            </div>
+
+            <!-- شبكة البطاقات -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8" id="energy-cards">
+                <!-- بطاقة 1: الطاقة الشمسية -->
+                <div class="energy-card group bg-slate-50 rounded-3xl p-6 border border-slate-200/80 hover:border-amber-400 hover:shadow-xl hover:-translate-y-1 transition-all duration-300" data-category="solar">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-solar-panel"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">الطاقة الشمسية</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        تحويل أشعة الشمس مباشرة إلى طاقة كهربائية باستخدام الخلايا الكهروضوئية أو أنظمة الطاقة الشمسية المركزة.
+                    </p>
+                    <div class="pt-4 border-t border-slate-200 flex justify-between items-center text-xs font-bold text-slate-500">
+                        <span>الكفاءة: 22% - 26%</span>
+                        <span class="text-amber-600">الأكثر انتشاراً</span>
+                    </div>
+                </div>
+
+                <!-- بطاقة 2: طاقة الرياح -->
+                <div class="energy-card group bg-slate-50 rounded-3xl p-6 border border-slate-200/80 hover:border-sky-400 hover:shadow-xl hover:-translate-y-1 transition-all duration-300" data-category="wind">
+                    <div class="w-14 h-14 rounded-2xl bg-sky-100 text-sky-600 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-wind"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">طاقة الرياح</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        استغلال حركة الرياح لتدوير توربينات عملاقة في البر والبحر لتوليد كميات هائلة من الكهرباء النظيفة.
+                    </p>
+                    <div class="pt-4 border-t border-slate-200 flex justify-between items-center text-xs font-bold text-slate-500">
+                        <span>الكفاءة: 35% - 45%</span>
+                        <span class="text-sky-600">قدرة عالية</span>
+                    </div>
+                </div>
+
+                <!-- بطاقة 3: الطاقة الكهرومائية -->
+                <div class="energy-card group bg-slate-50 rounded-3xl p-6 border border-slate-200/80 hover:border-blue-500 hover:shadow-xl hover:-translate-y-1 transition-all duration-300" data-category="hydro">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-100 text-blue-600 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-water"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">الطاقة الكهرومائية</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        توليد الكهرباء من تدفق المياه عبر السدود والأنهار، وتُعد من أقدم وأكثر مصادر الطاقة استقراراً وموثوقية.
+                    </p>
+                    <div class="pt-4 border-t border-slate-200 flex justify-between items-center text-xs font-bold text-slate-500">
+                        <span>الكفاءة: تصل إلى 90%</span>
+                        <span class="text-blue-600">الأكثر استقراراً</span>
+                    </div>
+                </div>
+
+                <!-- بطاقة 4: الهيدروجين الأخضر -->
+                <div class="energy-card group bg-slate-50 rounded-3xl p-6 border border-slate-200/80 hover:border-emerald-500 hover:shadow-xl hover:-translate-y-1 transition-all duration-300" data-category="hydrogen">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-atom"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">الهيدروجين الأخضر</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        وقود المستقبل النظيف، يُنتج عبر التحليل الكهربائي للماء باستخدام الطاقة المتجددة دون أي انبعاثات كربونية.
+                    </p>
+                    <div class="pt-4 border-t border-slate-200 flex justify-between items-center text-xs font-bold text-slate-500">
+                        <span>الانبعاثات: 0%</span>
+                        <span class="text-emerald-600">وقود المستقبل</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الإحصائيات العالمية (Stats Section) -->
+    <section id="stats" class="py-20 bg-slate-900 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                <div class="p-8 rounded-3xl bg-slate-800/60 border border-slate-700/50 backdrop-blur-sm">
+                    <div class="text-4xl sm:text-5xl font-black text-emerald-400 mb-2 counter" data-target="32">0</div>
+                    <div class="text-lg font-bold text-white mb-1">% من كهرباء العالم</div>
+                    <p class="text-sm text-slate-400">تُنتج حالياً من مصادر متجددة</p>
+                </div>
+
+                <div class="p-8 rounded-3xl bg-slate-800/60 border border-slate-700/50 backdrop-blur-sm">
+                    <div class="text-4xl sm:text-5xl font-black text-amber-400 mb-2 counter" data-target="85">0</div>
+                    <div class="text-lg font-bold text-white mb-1">% انخفاض التكلفة</div>
+                    <p class="text-sm text-slate-400">في أسعار الألواح الشمسية خلال عقد</p>
+                </div>
+
+                <div class="p-8 rounded-3xl bg-slate-800/60 border border-slate-700/50 backdrop-blur-sm">
+                    <div class="text-4xl sm:text-5xl font-black text-sky-400 mb-2 counter" data-target="14">0</div>
+                    <div class="text-lg font-bold text-white mb-1">مليون وظيفة</div>
+                    <p class="text-sm text-slate-400">في قطاع الطاقة النظيفة عالمياً</p>
+                </div>
+
+                <div class="p-8 rounded-3xl bg-slate-800/60 border border-slate-700/50 backdrop-blur-sm">
+                    <div class="text-4xl sm:text-5xl font-black text-teal-400 mb-2 counter" data-target="2050">0</div>
+                    <div class="text-lg font-bold text-white mb-1">الحياد الكربوني</div>
+                    <p class="text-sm text-slate-400">الهدف العالمي لصفر انبعاثات</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم حاسبة الطاقة الشمسية التفاعلية -->
+    <section id="calculator" class="py-24 bg-slate-50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl border border-slate-200/80 overflow-hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-12">
+                    <!-- جانب الإدخال -->
+                    <div class="lg:col-span-7 p-8 sm:p-12 space-y-8">
+                        <div>
+                            <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-700 text-xs font-bold">أداة تفاعلية</span>
+                            <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-3">حاسبة التوفير بالطاقة الشمسية</h2>
+                            <p class="text-slate-600 text-sm mt-2">أدخل قيمة فاتورة الكهرباء الشهرية التقريبية لمعرفة حجم النظام الشمسي المناسب لك ومقدار التوفير السنوي.</p>
+                        </div>
+
+                        <div class="space-y-6">
+                            <div>
+                                <div class="flex justify-between font-bold text-slate-700 mb-2">
+                                    <label for="bill-range">متوسط الفاتورة الشهرية (بالدولار $)</label>
+                                    <span id="bill-value" class="text-emerald-600 text-xl font-black">$150</span>
+                                </div>
+                                <input type="range" id="bill-range" min="30" max="1000" step="10" value="150" 
+                                       class="w-full h-3 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-emerald-600">
+                                <div class="flex justify-between text-xs text-slate-400 mt-1">
+                                    <span>$30</span>
+                                    <span>$500</span>
+                                    <span>$1000</span>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block font-bold text-slate-700 mb-2">نوع العقار</label>
+                                <div class="grid grid-cols-3 gap-3">
+                                    <button type="button" onclick="setPropertyType(1, this)" class="prop-btn active py-3 px-4 rounded-xl border-2 border-emerald-600 bg-emerald-50 text-emerald-700 font-bold text-sm transition-all">منزل سكني</button>
+                                    <button type="button" onclick="setPropertyType(1.2, this)" class="prop-btn py-3 px-4 rounded-xl border-2 border-slate-200 text-slate-600 font-bold text-sm hover:border-emerald-300 transition-all">مؤسسة / شركة</button>
+                                    <button type="button" onclick="setPropertyType(1.5, this)" class="prop-btn py-3 px-4 rounded-xl border-2 border-slate-200 text-slate-600 font-bold text-sm hover:border-emerald-300 transition-all">مصنع / مزرعة</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- جانب النتائج -->
+                    <div class="lg:col-span-5 bg-gradient-to-br from-slate-900 to-emerald-950 text-white p-8 sm:p-12 flex flex-col justify-between space-y-8">
+                        <div class="space-y-6">
+                            <h3 class="text-lg font-bold text-emerald-400 border-b border-white/10 pb-3">النتائج التقديرية لنظامك</h3>
+                            
+                            <div class="flex items-center justify-between">
+                                <span class="text-slate-300 text-sm">التوفير السنوي المتوقع:</span>
+                                <span id="annual-savings" class="text-3xl font-black text-amber-400">$1,440</span>
+                            </div>
+
+                            <div class="flex items-center justify-between">
+                                <span class="text-slate-300 text-sm">قدرة النظام المطلوبة:</span>
+                                <span id="system-size" class="text-xl font-bold text-white">4.5 كيلوواط</span>
+                            </div>
+
+                            <div class="flex items-center justify-between">
+                                <span class="text-slate-300 text-sm">عدد الألواح التقريبي:</span>
+                                <span id="panels-count" class="text-xl font-bold text-white">9 ألواح</span>
+                            </div>
+
+                            <div class="flex items-center justify-between">
+                                <span class="text-slate-300 text-sm">تقليل انبعاثات CO2:</span>
+                                <span id="co2-saved" class="text-xl font-bold text-emerald-400">3.2 طن/سنة</span>
+                            </div>
+                        </div>
+
+                        <a href="#contact" class="w-full py-3.5 px-6 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-center transition-all shadow-lg">
+                            اطلب دراسة مجانية لمنزلك
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التواصل (Contact Section) -->
+    <section id="contact" class="py-24 bg-white border-t border-slate-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 space-y-3">
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900">ابدأ رحلتك نحو الطاقة النظيفة</h2>
+                <p class="text-slate-600">تواصل مع فريق خبرائنا للحصول على استشارة مجانية وعرض سعر مخصص لمشروعك.</p>
+            </div>
+
+            <!-- رسالة تنبيه مخصصة عند الإرسال -->
+            <div id="form-feedback" class="hidden mb-6 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-800 font-bold text-center">
+                <i class="fa-solid fa-circle-check text-emerald-600 ml-2"></i>
+                تم استلام طلبك بنجاح! سيتواصل معك مهندس الطاقة المختص قريباً.
+            </div>
+
+            <form id="contact-form" class="space-y-6 bg-slate-50 p-8 sm:p-10 rounded-3xl border border-slate-200/80">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <label for="name" class="block text-sm font-bold text-slate-700 mb-2">الاسم الكامل</label>
+                        <input type="text" id="name" required placeholder="أحمد محمد" 
+                               class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 outline-none transition-all bg-white">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-bold text-slate-700 mb-2">البريد الإلكتروني</label>
+                        <input type="email" id="email" required placeholder="name@example.com" 
+                               class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 outline-none transition-all bg-white">
+                    </div>
+                </div>
+
+                <div>
+                    <label for="interest" class="block text-sm font-bold text-slate-700 mb-2">مجال الاهتمام</label>
+                    <select id="interest" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 outline-none transition-all bg-white">
+                        <option value="solar">تركيب ألواح طاقة شمسية</option>
+                        <option value="wind">حلول طاقة الرياح</option>
+                        <option value="audit">تدقيق وترشيد استهلاك الطاقة</option>
+                        <option value="other">استشارة عامة</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="message" class="block text-sm font-bold text-slate-700 mb-2">تفاصيل إضافية</label>
+                    <textarea id="message" rows="4" required placeholder="اكتب رسالتك أو استفسارك هنا..." 
+                              class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 outline-none transition-all bg-white"></textarea>
+                </div>
+
+                <button type="submit" class="w-full py-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-lg shadow-lg shadow-emerald-600/20 transition-all">
+                    إرسال الطلب
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- التذييل (Footer) -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-emerald-500 flex items-center justify-center text-slate-950">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+                <span class="text-xl font-black text-white">طاقة المستقبل</span>
+            </div>
+            
+            <p class="text-sm text-center md:text-right">
+                © 2026 جميع الحقوق محفوظة لمنصة طاقة المستقبل. نحو كوكب أخضر ومستدام.
+            </p>
+
+            <div class="flex gap-4 text-lg">
+                <a href="#" class="hover:text-emerald-400 transition-colors"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" class="hover:text-emerald-400 transition-colors"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" class="hover:text-emerald-400 transition-colors"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- الأكواد البرمجية التفاعلية (JavaScript) -->
+    <script>
+        // 1. التحكم في قائمة الهواتف المحمولة
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // إغلاق القائمة عند النقر على أي رابط بداخلها
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // 2. تصفية بطاقات مصادر الطاقة
+        function filterEnergy(category) {
+            const cards = document.querySelectorAll('.energy-card');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            // تحديث شكل الأزرار
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-emerald-600', 'text-white', 'shadow-md');
+                btn.classList.add('bg-slate-100', 'text-slate-600');
+            });
+            event.target.classList.remove('bg-slate-100', 'text-slate-600');
+            event.target.classList.add('bg-emerald-600', 'text-white', 'shadow-md');
+
+            // إظهار وإخفاء البطاقات
+            cards.forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // 3. منطق حاسبة الطاقة الشمسية التفاعلية
+        const billRange = document.getElementById('bill-range');
+        const billValue = document.getElementById('bill-value');
+        const annualSavings = document.getElementById('annual-savings');
+        const systemSize = document.getElementById('system-size');
+        const panelsCount = document.getElementById('panels-count');
+        const co2Saved = document.getElementById('co2-saved');
+        let propertyMultiplier = 1;
+
+        function calculateSolar() {
+            const monthlyBill = parseFloat(billRange.value);
+            billValue.textContent = `$${monthlyBill}`;
+
+            // معادلات تقديرية واقعية
+            const yearlySavings = Math.round(monthlyBill * 12 * 0.80); // توفير 80% من الفاتورة
+            const kwNeeded = ((monthlyBill / 35) * propertyMultiplier).toFixed(1);
+            const panels = Math.ceil((kwNeeded * 1000) / 500); // افتراض لوح بقدرة 500 واط
+            const co2 = (kwNeeded * 0.7).toFixed(1);
+
+            annualSavings.textContent = `$${yearlySavings.toLocaleString()}`;
+            systemSize.textContent = `${kwNeeded} كيلوواط`;
+            panelsCount.textContent = `${panels} ألواح`;
+            co2Saved.textContent = `${co2} طن/سنة`;
+        }
+
+        function setPropertyType(multiplier, btnElement) {
+            propertyMultiplier = multiplier;
+            document.querySelectorAll('.prop-btn').forEach(btn => {
+                btn.classList.remove('border-emerald-600', 'bg-emerald-50', 'text-emerald-700');
+                btn.classList.add('border-slate-200', 'text-slate-600');
+            });
+            btnElement.classList.remove('border-slate-200', 'text-slate-600');
+            btnElement.classList.add('border-emerald-600', 'bg-emerald-50', 'text-emerald-700');
+            calculateSolar();
+        }
+
+        billRange.addEventListener('input', calculateSolar);
+        // تشغيل الحساب عند تحميل الصفحة
+        calculateSolar();
+
+        // 4. تحريك الأرقام في قسم الإحصائيات عند الوصول إليها
+        const counters = document.querySelectorAll('.counter');
+        let counted = false;
+
+        const observer = new IntersectionObserver((entries) => {
+            if (entries[0].isIntersecting && !counted) {
+                counted = true;
+                counters.forEach(counter => {
+                    const target = +counter.getAttribute('data-target');
+                    const increment = target / 50;
+                    let current = 0;
+
+                    const updateCounter = () => {
+                        current += increment;
+                        if (current < target) {
+                            counter.innerText = Math.ceil(current);
+                            setTimeout(updateCounter, 30);
+                        } else {
+                            counter.innerText = target;
+                        }
+                    };
+                    updateCounter();
+                });
+            }
+        }, { threshold: 0.5 });
+
+        observer.observe(document.getElementById('stats'));
+
+        // 5. معالجة نموذج التواصل
+        const contactForm = document.getElementById('contact-form');
+        const formFeedback = document.getElementById('form-feedback');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            formFeedback.classList.remove('hidden');
+            contactForm.reset();
+            setTimeout(() => {
+                formFeedback.classList.add('hidden');
+            }, 5000);
+        });
+    </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>طاقة المستقبل | نحو عالم مستدام ونظيف</title>
+    <!-- استدعاء مكتبة Tailwind CSS للتصميم -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- استدعاء خط Cairo من Google Fonts لدعم اللغة العربية بشكل أنيق -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <!-- استدعاء مكتبة أيقونات Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#10b981', // أخضر زمردي
+                        secondary: '#0f172a', // كحلي داكن
+                        accent: '#f59e0b', // أصفر شمسي
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- شريط التنقل العلوي (Navbar) -->
+    <header class="fixed w-full top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- الشعار -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-emerald-500 to-teal-400 flex items-center justify-center text-white shadow-lg shadow-emerald-500/30 group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-bolt text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-black bg-gradient-to-l from-slate-900 to-emerald-600 bg-clip-text text-transparent">
+                        طاقة المستقبل
+                    </span>
+                </a>
+
+                <!-- روابط التنقل للشاشات الكبيرة -->
+                <nav class="hidden md:flex items-center gap-8 font-semibold text-slate-600">
+                    <a href="#home" class="hover:text-emerald-600 transition-colors">الرئيسية</a>
+                    <a href="#types" class="hover:text-emerald-600 transition-colors">مصادر الطاقة</a>
+                    <a href="#stats" class="hover:text-emerald-600 transition-colors">إحصائيات عالمية</a>
+                    <a href="#calculator" class="hover:text-emerald-600 transition-colors">حاسبة الطاقة الشمسية</a>
+                    <a href="#contact" class="px-5 py-2.5 rounded-xl bg-emerald-600 text-white hover:bg-emerald-700 transition-all shadow-md shadow-emerald-600/20">
+                        تواصل معنا
+                    </a>
+                </nav>
+
+                <!-- زر القائمة للهواتف -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100 focus:outline-none">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- قائمة الهواتف المنسدلة -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-3 shadow-xl">
+            <a href="#home" class="block py-2 px-3 rounded-lg font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-600">الرئيسية</a>
+            <a href="#types" class="block py-2 px-3 rounded-lg font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-600">مصادر الطاقة</a>
+            <a href="#stats" class="block py-2 px-3 rounded-lg font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-600">إحصائيات عالمية</a>
+            <a href="#calculator" class="block py-2 px-3 rounded-lg font-semibold text-slate-700 hover:bg-emerald-50 hover:text-emerald-600">حاسبة الطاقة الشمسية</a>
+            <a href="#contact" class="block py-2.5 px-3 rounded-xl bg-emerald-600 text-white text-center font-bold">تواصل معنا</a>
+        </div>
+    </header>
+
+    <!-- القسم الرئيسي (Hero Section) -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-44 lg:pb-32 overflow-hidden bg-slate-900 text-white">
+        <!-- خلفية جمالية متدرجة -->
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-emerald-900/40 via-slate-900 to-slate-950"></div>
+        <div class="absolute -top-24 -left-24 w-96 h-96 bg-emerald-500/20 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8 text-center lg:text-right">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-sm font-bold">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                        نحو مستقبل خالٍ من الانبعاثات الكربونية
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight">
+                        قوة الطبيعة بين يديك لبناء <span class="text-transparent bg-clip-text bg-gradient-to-l from-emerald-400 to-amber-300">غدٍ مستدام</span>
+                    </h1>
+                    <p class="text-lg sm:text-xl text-slate-300 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        اكتشف أحدث تقنيات الطاقة النظيفة والمتجددة. من الألواح الشمسية عالية الكفاءة إلى طاقة الرياح والهيدروجين الأخضر، نساعدك في التحول نحو طاقة ذكية وصديقة للبيئة.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#calculator" class="px-8 py-4 rounded-2xl bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold text-lg transition-all shadow-lg shadow-emerald-500/25 flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-calculator"></i>
+                            احسب توفيرك الآن
+                        </a>
+                        <a href="#types" class="px-8 py-4 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-lg backdrop-blur-sm border border-white/10 transition-all flex items-center justify-center gap-2">
+                            استكشف المصادر
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- بطاقة بصرية تفاعلية -->
+                <div class="relative mx-auto w-full max-w-lg">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-700/50 bg-slate-800/50 backdrop-blur-xl p-6 space-y-6">
+                        <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=800&q=80" 
+                             onerror="this.src='https://placehold.co/800x500/0f172a/10b981?text=Clean+Energy'"
+                             alt="ألواح الطاقة الشمسية" 
+                             class="w-full h-64 object-cover rounded-2xl">
+                        
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-700/50">
+                                <div class="text-amber-400 text-2xl mb-1"><i class="fa-solid fa-sun"></i></div>
+                                <div class="text-2xl font-black text-white">100%</div>
+                                <div class="text-xs text-slate-400">طاقة نظيفة ومتجددة</div>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-slate-900/80 border border-slate-700/50">
+                                <div class="text-emerald-400 text-2xl mb-1"><i class="fa-solid fa-leaf"></i></div>
+                                <div class="text-2xl font-black text-white">-75%</div>
+                                <div class="text-xs text-slate-400">تقليل البصمة الكربونية</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم أنواع ومصادر الطاقة المتجددة -->
+    <section id="types" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-emerald-600 font-bold tracking-wider uppercase text-sm">التنوع البيئي</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900">أهم مصادر الطاقة المتجددة</h2>
+                <p class="text-slate-600 text-lg">تعتمد استراتيجيات الطاقة الحديثة على تنويع المصادر الطبيعية لضمان استدامة الإمدادات الكهربائية دون الإضرار بكوكب الأرض.</p>
+            </div>
+
+            <!-- أزرار تصفية المصادر -->
+            <div class="flex flex-wrap justify-center gap-3 mb-12" id="filter-buttons">
+                <button onclick="filterEnergy('all')" class="filter-btn active px-6 py-2.5 rounded-full font-bold text-sm bg-emerald-600 text-white shadow-md transition-all">الكل</button>
+                <button onclick="filterEnergy('solar')" class="filter-btn px-6 py-2.5 rounded-full font-bold text-sm bg-slate-100 text-slate-600 hover:bg-emerald-50 hover:text-emerald-600 transition-all">الطاقة الشمسية</button>
+                <button onclick="filterEnergy('wind')" class="filter-btn px-6 py-2.5 rounded-full font-bold text-sm bg-slate-100 text-slate-600 hover:bg-emerald-50 hover:text-emerald-600 transition-all">طاقة الرياح</button>
+                <button onclick="filterEnergy('hydro')" class="filter-btn px-6 py-2.5 rounded-full font-bold text-sm bg-slate-100 text-slate-600 hover:bg-emerald-50 hover:text-emerald-600 transition-all">الطاقة الكهرومائية</button>
+                <button onclick="filterEnergy('hydrogen')" class="filter-btn px-6 py-2.5 rounded-full font-bold text-sm bg-slate-100 text-slate-600 hover:bg-emerald-50 hover:text-emerald-600 transition-all">الهيدروجين الأخضر</button>
+            </div>
+
+            <!-- شبكة البطاقات -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8" id="energy-cards">
+                <!-- بطاقة 1: الطاقة الشمسية -->
+                <div class="energy-card group bg-slate-50 rounded-3xl p-6 border border-slate-200/80 hover:border-amber-400 hover:shadow-xl hover:-translate-y-1 transition-all duration-300" data-category="solar">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-solar-panel"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">الطاقة الشمسية</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        تحويل أشعة الشمس مباشرة إلى طاقة كهربائية باستخدام الخلايا الكهروضوئية أو أنظمة الطاقة الشمسية المركزة.
+                    </p>
+                    <div class="pt-4 border-t border-slate-200 flex justify-between items-center text-xs font-bold text-slate-500">
+                        <span>الكفاءة: 22% - 26%</span>
+                        <span class="text-amber-600">الأكثر انتشاراً</span>
+                    </div>
+                </div>
+
+                <!-- بطاقة 2: طاقة الرياح -->
+                <div class="energy-card group bg-slate-50 rounded-3xl p-6 border border-slate-200/80 hover:border-sky-400 hover:shadow-xl hover:-translate-y-1 transition-all duration-300" data-category="wind">
+                    <div class="w-14 h-14 rounded-2xl bg-sky-100 text-sky-600 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-wind"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">طاقة الرياح</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        استغلال حركة الرياح لتدوير توربينات عملاقة في البر والبحر لتوليد كميات هائلة من الكهرباء النظيفة.
+                    </p>
+                    <div class="pt-4 border-t border-slate-200 flex justify-between items-center text-xs font-bold text-slate-500">
+                        <span>الكفاءة: 35% - 45%</span>
+                        <span class="text-sky-600">قدرة عالية</span>
+                    </div>
+                </div>
+
+                <!-- بطاقة 3: الطاقة الكهرومائية -->
+                <div class="energy-card group bg-slate-50 rounded-3xl p-6 border border-slate-200/80 hover:border-blue-500 hover:shadow-xl hover:-translate-y-1 transition-all duration-300" data-category="hydro">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-100 text-blue-600 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-water"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">الطاقة الكهرومائية</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        توليد الكهرباء من تدفق المياه عبر السدود والأنهار، وتُعد من أقدم وأكثر مصادر الطاقة استقراراً وموثوقية.
+                    </p>
+                    <div class="pt-4 border-t border-slate-200 flex justify-between items-center text-xs font-bold text-slate-500">
+                        <span>الكفاءة: تصل إلى 90%</span>
+                        <span class="text-blue-600">الأكثر استقراراً</span>
+                    </div>
+                </div>
+
+                <!-- بطاقة 4: الهيدروجين الأخضر -->
+                <div class="energy-card group bg-slate-50 rounded-3xl p-6 border border-slate-200/80 hover:border-emerald-500 hover:shadow-xl hover:-translate-y-1 transition-all duration-300" data-category="hydrogen">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-atom"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">الهيدروجين الأخضر</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        وقود المستقبل النظيف، يُنتج عبر التحليل الكهربائي للماء باستخدام الطاقة المتجددة دون أي انبعاثات كربونية.
+                    </p>
+                    <div class="pt-4 border-t border-slate-200 flex justify-between items-center text-xs font-bold text-slate-500">
+                        <span>الانبعاثات: 0%</span>
+                        <span class="text-emerald-600">وقود المستقبل</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الإحصائيات العالمية (Stats Section) -->
+    <section id="stats" class="py-20 bg-slate-900 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                <div class="p-8 rounded-3xl bg-slate-800/60 border border-slate-700/50 backdrop-blur-sm">
+                    <div class="text-4xl sm:text-5xl font-black text-emerald-400 mb-2 counter" data-target="32">0</div>
+                    <div class="text-lg font-bold text-white mb-1">% من كهرباء العالم</div>
+                    <p class="text-sm text-slate-400">تُنتج حالياً من مصادر متجددة</p>
+                </div>
+
+                <div class="p-8 rounded-3xl bg-slate-800/60 border border-slate-700/50 backdrop-blur-sm">
+                    <div class="text-4xl sm:text-5xl font-black text-amber-400 mb-2 counter" data-target="85">0</div>
+                    <div class="text-lg font-bold text-white mb-1">% انخفاض التكلفة</div>
+                    <p class="text-sm text-slate-400">في أسعار الألواح الشمسية خلال عقد</p>
+                </div>
+
+                <div class="p-8 rounded-3xl bg-slate-800/60 border border-slate-700/50 backdrop-blur-sm">
+                    <div class="text-4xl sm:text-5xl font-black text-sky-400 mb-2 counter" data-target="14">0</div>
+                    <div class="text-lg font-bold text-white mb-1">مليون وظيفة</div>
+                    <p class="text-sm text-slate-400">في قطاع الطاقة النظيفة عالمياً</p>
+                </div>
+
+                <div class="p-8 rounded-3xl bg-slate-800/60 border border-slate-700/50 backdrop-blur-sm">
+                    <div class="text-4xl sm:text-5xl font-black text-teal-400 mb-2 counter" data-target="2050">0</div>
+                    <div class="text-lg font-bold text-white mb-1">الحياد الكربوني</div>
+                    <p class="text-sm text-slate-400">الهدف العالمي لصفر انبعاثات</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم حاسبة الطاقة الشمسية التفاعلية -->
+    <section id="calculator" class="py-24 bg-slate-50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl border border-slate-200/80 overflow-hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-12">
+                    <!-- جانب الإدخال -->
+                    <div class="lg:col-span-7 p-8 sm:p-12 space-y-8">
+                        <div>
+                            <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-700 text-xs font-bold">أداة تفاعلية</span>
+                            <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-3">حاسبة التوفير بالطاقة الشمسية</h2>
+                            <p class="text-slate-600 text-sm mt-2">أدخل قيمة فاتورة الكهرباء الشهرية التقريبية لمعرفة حجم النظام الشمسي المناسب لك ومقدار التوفير السنوي.</p>
+                        </div>
+
+                        <div class="space-y-6">
+                            <div>
+                                <div class="flex justify-between font-bold text-slate-700 mb-2">
+                                    <label for="bill-range">متوسط الفاتورة الشهرية (بالدولار $)</label>
+                                    <span id="bill-value" class="text-emerald-600 text-xl font-black">$150</span>
+                                </div>
+                                <input type="range" id="bill-range" min="30" max="1000" step="10" value="150" 
+                                       class="w-full h-3 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-emerald-600">
+                                <div class="flex justify-between text-xs text-slate-400 mt-1">
+                                    <span>$30</span>
+                                    <span>$500</span>
+                                    <span>$1000</span>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block font-bold text-slate-700 mb-2">نوع العقار</label>
+                                <div class="grid grid-cols-3 gap-3">
+                                    <button type="button" onclick="setPropertyType(1, this)" class="prop-btn active py-3 px-4 rounded-xl border-2 border-emerald-600 bg-emerald-50 text-emerald-700 font-bold text-sm transition-all">منزل سكني</button>
+                                    <button type="button" onclick="setPropertyType(1.2, this)" class="prop-btn py-3 px-4 rounded-xl border-2 border-slate-200 text-slate-600 font-bold text-sm hover:border-emerald-300 transition-all">مؤسسة / شركة</button>
+                                    <button type="button" onclick="setPropertyType(1.5, this)" class="prop-btn py-3 px-4 rounded-xl border-2 border-slate-200 text-slate-600 font-bold text-sm hover:border-emerald-300 transition-all">مصنع / مزرعة</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- جانب النتائج -->
+                    <div class="lg:col-span-5 bg-gradient-to-br from-slate-900 to-emerald-950 text-white p-8 sm:p-12 flex flex-col justify-between space-y-8">
+                        <div class="space-y-6">
+                            <h3 class="text-lg font-bold text-emerald-400 border-b border-white/10 pb-3">النتائج التقديرية لنظامك</h3>
+                            
+                            <div class="flex items-center justify-between">
+                                <span class="text-slate-300 text-sm">التوفير السنوي المتوقع:</span>
+                                <span id="annual-savings" class="text-3xl font-black text-amber-400">$1,440</span>
+                            </div>
+
+                            <div class="flex items-center justify-between">
+                                <span class="text-slate-300 text-sm">قدرة النظام المطلوبة:</span>
+                                <span id="system-size" class="text-xl font-bold text-white">4.5 كيلوواط</span>
+                            </div>
+
+                            <div class="flex items-center justify-between">
+                                <span class="text-slate-300 text-sm">عدد الألواح التقريبي:</span>
+                                <span id="panels-count" class="text-xl font-bold text-white">9 ألواح</span>
+                            </div>
+
+                            <div class="flex items-center justify-between">
+                                <span class="text-slate-300 text-sm">تقليل انبعاثات CO2:</span>
+                                <span id="co2-saved" class="text-xl font-bold text-emerald-400">3.2 طن/سنة</span>
+                            </div>
+                        </div>
+
+                        <a href="#contact" class="w-full py-3.5 px-6 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-center transition-all shadow-lg">
+                            اطلب دراسة مجانية لمنزلك
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التواصل (Contact Section) -->
+    <section id="contact" class="py-24 bg-white border-t border-slate-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 space-y-3">
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900">ابدأ رحلتك نحو الطاقة النظيفة</h2>
+                <p class="text-slate-600">تواصل مع فريق خبرائنا للحصول على استشارة مجانية وعرض سعر مخصص لمشروعك.</p>
+            </div>
+
+            <!-- رسالة تنبيه مخصصة عند الإرسال -->
+            <div id="form-feedback" class="hidden mb-6 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-800 font-bold text-center">
+                <i class="fa-solid fa-circle-check text-emerald-600 ml-2"></i>
+                تم استلام طلبك بنجاح! سيتواصل معك مهندس الطاقة المختص قريباً.
+            </div>
+
+            <form id="contact-form" class="space-y-6 bg-slate-50 p-8 sm:p-10 rounded-3xl border border-slate-200/80">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <label for="name" class="block text-sm font-bold text-slate-700 mb-2">الاسم الكامل</label>
+                        <input type="text" id="name" required placeholder="أحمد محمد" 
+                               class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 outline-none transition-all bg-white">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-bold text-slate-700 mb-2">البريد الإلكتروني</label>
+                        <input type="email" id="email" required placeholder="name@example.com" 
+                               class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 outline-none transition-all bg-white">
+                    </div>
+                </div>
+
+                <div>
+                    <label for="interest" class="block text-sm font-bold text-slate-700 mb-2">مجال الاهتمام</label>
+                    <select id="interest" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 outline-none transition-all bg-white">
+                        <option value="solar">تركيب ألواح طاقة شمسية</option>
+                        <option value="wind">حلول طاقة الرياح</option>
+                        <option value="audit">تدقيق وترشيد استهلاك الطاقة</option>
+                        <option value="other">استشارة عامة</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="message" class="block text-sm font-bold text-slate-700 mb-2">تفاصيل إضافية</label>
+                    <textarea id="message" rows="4" required placeholder="اكتب رسالتك أو استفسارك هنا..." 
+                              class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 outline-none transition-all bg-white"></textarea>
+                </div>
+
+                <button type="submit" class="w-full py-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-lg shadow-lg shadow-emerald-600/20 transition-all">
+                    إرسال الطلب
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- التذييل (Footer) -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-emerald-500 flex items-center justify-center text-slate-950">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+                <span class="text-xl font-black text-white">طاقة المستقبل</span>
+            </div>
+            
+            <p class="text-sm text-center md:text-right">
+                © 2026 جميع الحقوق محفوظة لمنصة طاقة المستقبل. نحو كوكب أخضر ومستدام.
+            </p>
+
+            <div class="flex gap-4 text-lg">
+                <a href="#" class="hover:text-emerald-400 transition-colors"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" class="hover:text-emerald-400 transition-colors"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" class="hover:text-emerald-400 transition-colors"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- الأكواد البرمجية التفاعلية (JavaScript) -->
+    <script>
+        // 1. التحكم في قائمة الهواتف المحمولة
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // إغلاق القائمة عند النقر على أي رابط بداخلها
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // 2. تصفية بطاقات مصادر الطاقة
+        function filterEnergy(category) {
+            const cards = document.querySelectorAll('.energy-card');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            // تحديث شكل الأزرار
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-emerald-600', 'text-white', 'shadow-md');
+                btn.classList.add('bg-slate-100', 'text-slate-600');
+            });
+            event.target.classList.remove('bg-slate-100', 'text-slate-600');
+            event.target.classList.add('bg-emerald-600', 'text-white', 'shadow-md');
+
+            // إظهار وإخفاء البطاقات
+            cards.forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // 3. منطق حاسبة الطاقة الشمسية التفاعلية
+        const billRange = document.getElementById('bill-range');
+        const billValue = document.getElementById('bill-value');
+        const annualSavings = document.getElementById('annual-savings');
+        const systemSize = document.getElementById('system-size');
+        const panelsCount = document.getElementById('panels-count');
+        const co2Saved = document.getElementById('co2-saved');
+        let propertyMultiplier = 1;
+
+        function calculateSolar() {
+            const monthlyBill = parseFloat(billRange.value);
+            billValue.textContent = `$${monthlyBill}`;
+
+            // معادلات تقديرية واقعية
+            const yearlySavings = Math.round(monthlyBill * 12 * 0.80); // توفير 80% من الفاتورة
+            const kwNeeded = ((monthlyBill / 35) * propertyMultiplier).toFixed(1);
+            const panels = Math.ceil((kwNeeded * 1000) / 500); // افتراض لوح بقدرة 500 واط
+            const co2 = (kwNeeded * 0.7).toFixed(1);
+
+            annualSavings.textContent = `$${yearlySavings.toLocaleString()}`;
+            systemSize.textContent = `${kwNeeded} كيلوواط`;
+            panelsCount.textContent = `${panels} ألواح`;
+            co2Saved.textContent = `${co2} طن/سنة`;
+        }
+
+        function setPropertyType(multiplier, btnElement) {
+            propertyMultiplier = multiplier;
+            document.querySelectorAll('.prop-btn').forEach(btn => {
+                btn.classList.remove('border-emerald-600', 'bg-emerald-50', 'text-emerald-700');
+                btn.classList.add('border-slate-200', 'text-slate-600');
+            });
+            btnElement.classList.remove('border-slate-200', 'text-slate-600');
+            btnElement.classList.add('border-emerald-600', 'bg-emerald-50', 'text-emerald-700');
+            calculateSolar();
+        }
+
+        billRange.addEventListener('input', calculateSolar);
+        // تشغيل الحساب عند تحميل الصفحة
+        calculateSolar();
+
+        // 4. تحريك الأرقام في قسم الإحصائيات عند الوصول إليها
+        const counters = document.querySelectorAll('.counter');
+        let counted = false;
+
+        const observer = new IntersectionObserver((entries) => {
+            if (entries[0].isIntersecting && !counted) {
+                counted = true;
+                counters.forEach(counter => {
+                    const target = +counter.getAttribute('data-target');
+                    const increment = target / 50;
+                    let current = 0;
+
+                    const updateCounter = () => {
+                        current += increment;
+                        if (current < target) {
+                            counter.innerText = Math.ceil(current);
+                            setTimeout(updateCounter, 30);
+                        } else {
+                            counter.innerText = target;
+                        }
+                    };
+                    updateCounter();
+                });
+            }
+        }, { threshold: 0.5 });
+
+        observer.observe(document.getElementById('stats'));
+
+        // 5. معالجة نموذج التواصل
+        const contactForm = document.getElementById('contact-form');
+        const formFeedback = document.getElementById('form-feedback');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            formFeedback.classList.remove('hidden');
+            contactForm.reset();
+            setTimeout(() => {
+                formFeedback.classList.add('hidden');
+            }, 5000);
+        });
+    </script>
+</body>
+</html>
